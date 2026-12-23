@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../../sword"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "57 - 60"
+	}
+}
